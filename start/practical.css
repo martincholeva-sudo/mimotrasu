@@ -16,3 +16,8 @@ main>#nextPanel{grid-column:2!important;grid-row:1/10!important;align-self:start
 
 /* Keep bookmarks in the page flow on every screen. */
 #bookmarksPanel{position:relative;top:auto;left:auto;right:auto}body.bookmarks-expanded::before{display:none}#bookmarksDrawer[hidden]{display:none!important}
+
+/* Match the public MIMO TRASU typography and black/orange palette. */
+body{background:#000;color:#f5f5f5;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif}.shade{background:linear-gradient(90deg,#000d,#0008 46%,#0004),linear-gradient(0deg,#000c,transparent 65%)!important}main>#nextPanel{background:#111e;border-color:#444}#search{background:#171717df!important;border-color:#444}.submit{background:#ff7e00!important;color:#000!important}.modes button[aria-pressed=true]{color:#ff7e00;border-color:#ff7e00}.shortcuts a span:not(.shortcut-label){background:#111b;border-color:#444}.primary{background:#ff7e00;color:#000;border-color:#ff7e00}#bookmarksToggle,#bookmarksPanel.open #bookmarksToggle,#bookmarksDrawer{background:#111e!important;border-color:#444}#bookmarksFrame{filter:none}.bookmarks-symbol{background:#ff7e001a;color:#ff7e00;border-color:#ff7e0044}.bookmarks-chevron{border-color:#ff7e00}.brand{font-weight:300;letter-spacing:3px}.brand span{color:#ff7e00}h1{font-weight:300}dialog{background:#111;color:#f5f5f5;border-color:#444}
+
+:root{background:#000}body{background:transparent}dialog::backdrop{background:#000b}dialog p,dialog .hint{color:#bbb!important}.themes button,.copy-row button,.upload,.copy-row input,.editor-form input{background:#111;border-color:#444;color:#f5f5f5}.soft-button{background:#ff7e00;color:#000}.intro,.modes button,.portal p,.portal small,footer,.eyebrow{color:#bbb}.shortcuts a{color:#f5f5f5}
