@@ -1,0 +1,18 @@
+
+html{overflow-x:hidden}body{display:block;min-height:100dvh;height:auto!important;overflow-y:auto!important;font-size:16px}
+body>header,body>#bookmarksPanel,body>main,body>footer{width:min(1200px,92%);margin-left:auto;margin-right:auto}
+body>header{padding:24px 0}.brand{font-size:20px}.top-actions button{font-size:14px;min-height:44px}
+body>main{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);column-gap:56px;row-gap:0;padding:40px 0 32px!important;max-width:1200px!important;margin:0 auto!important}
+main>#date,main>#clock,main>h1,main>.intro,main>section,main>nav,main>.small-actions,main>.portal{grid-column:1!important;grid-row:auto!important}
+main>#date{font-size:14px;margin:0 0 10px}main>#clock{font-size:80px;line-height:1.05;letter-spacing:-4px;margin:0 0 14px}main>h1{font-size:32px;margin:0 0 8px}main>.intro{font-size:16px;margin:0 0 24px}
+main>#nextPanel{grid-column:2!important;grid-row:1/10!important;align-self:start;margin:0;padding:24px;border:1px solid #ffffff36;border-radius:14px;background:#102019d9;backdrop-filter:blur(20px)}
+#nextFrame{height:320px;min-height:180px;width:100%;border:0}.shortcuts{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px 8px;margin-top:8px}.shortcuts a{font-size:14px;min-height:72px}.shortcuts a span:not(.shortcut-label){height:46px;width:46px}.shortcuts .shortcut-label{font-size:14px!important}
+.modes{gap:8px 16px}.modes button{font-size:14px;min-height:44px}.small-actions .quiet{font-size:14px;min-height:44px}.portal{margin-top:24px;padding-top:20px}.portal small{font-size:12px}.portal p{font-size:15px}footer{font-size:12px;padding:24px 0!important;position:static!important}
+#bookmarksPanel{max-width:1200px!important}#bookmarksDrawer{position:relative;max-height:none!important}#bookmarksViewport iframe{min-height:300px}#bookmarksToggle{min-height:60px}.bookmarks-description{font-size:14px}.bookmarks-action{font-size:14px}
+.is-calm main{display:block!important;max-width:700px!important}.is-calm #nextPanel{display:none!important}.is-calm .shortcuts{margin-top:18px}
+@media(max-width:950px){body>main{column-gap:26px;grid-template-columns:minmax(0,1fr) minmax(280px,.9fr)}main>#clock{font-size:68px}.shortcuts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){body>main{display:flex!important;flex-direction:column;gap:0;padding:24px 0!important;width:92%}body>header{padding:16px 0;gap:8px}.brand{font-size:17px}.brand small{font-size:9px}.top-actions button{font-size:13px}main>#clock{font-size:64px}main>h1{font-size:28px}main>.intro{margin-bottom:20px}.shortcuts{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px}.shortcuts a{font-size:14px}.modes{gap:4px 12px}.modes button{font-size:14px;min-height:44px}.small-actions{margin-top:12px}main>#nextPanel{margin:24px 0 0;padding:18px;width:100%;order:8}.portal{order:9;margin-top:20px}.portal .primary{font-size:16px;min-height:48px}footer{display:block;font-size:12px!important}.bookmarks-action{display:none}#bookmarksDrawer{padding:6px}#bookmarksViewport iframe{height:380px!important}#search input{font-size:16px}.submit{min-width:44px;min-height:44px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* Keep bookmarks in the page flow on every screen. */
+#bookmarksPanel{position:relative;top:auto;left:auto;right:auto}body.bookmarks-expanded::before{display:none}#bookmarksDrawer[hidden]{display:none!important}

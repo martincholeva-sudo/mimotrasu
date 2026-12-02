@@ -51,7 +51,7 @@
   toggle.setAttribute('aria-expanded','true');resizeFrame();
   // Do not load the private content before the user explicitly opens it.
   if(!frame.hasAttribute('src'))frame.src=frame.dataset.src;
-  else{post('close');sendTheme();}
+  else{childOpen=true;childHeight=340;resizeFrame();sendTheme();}
  }
  toggle.addEventListener('click',()=>expanded?close():open());
  closeButton.addEventListener('click',()=>close(true));
